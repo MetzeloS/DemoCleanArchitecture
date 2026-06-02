@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="CleanArchDemo.Api/CleanArchDemo.Api.csproj" />
+  <Project Path="CleanArchDemo.Application/CleanArchDemo.Application.csproj" />
+  <Project Path="CleanArchDemo.Domain/CleanArchDemo.Domain.csproj" />
+  <Project Path="CleanArchDemo.Infrastructure/CleanArchDemo.Infrastructure.csproj" />
+</Solution>
